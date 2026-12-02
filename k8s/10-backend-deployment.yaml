@@ -19,7 +19,7 @@ spec:
         - name: ghcr-creds
       containers:
         - name: backend
-          image: ghcr.io/rrc-w2025-ravi/module_6_part3-backend:24ed0113fcc3db9a6426ab95ebdff879f3513731
+          image: ghcr.io/rrc-w2025-ravi/module_6_part3-backend:4fec89542c5893ba7e77cf6e9be346e50f03107b
           imagePullPolicy: IfNotPresent
           ports:
             - name: http
